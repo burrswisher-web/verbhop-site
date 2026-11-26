@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verb Monsters · a verb game for ages 9 to 11</title>
+<meta name="description" content="Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. Ten funny monsters act out 50 everyday verbs. Pick the sentence, write the verb, say it aloud.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#8E9BF5; --ink:#1B1B3A; --sun:#FFC400; --mint:#7FE3C4; --cream:#FFE9A8; --muted:#2E3157; --page:#EEF3FF; }
+html, body { margin:0; background:var(--page); color:var(--ink); font-family:'Nunito', system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+* { box-sizing:border-box; }
+a { color:var(--ink); text-decoration-thickness:2px; text-underline-offset:3px; }
+a:hover { color:#5E6386; }
+img { max-width:100%; }
+.wrap { max-width:1200px; margin:0 auto; padding-left:clamp(16px,4vw,40px); padding-right:clamp(16px,4vw,40px); }
+.monsters { background:var(--bg); border-top:3px solid var(--ink); border-bottom:3px solid var(--ink); }
+.sec { padding-top:clamp(48px,7vw,88px); padding-bottom:clamp(48px,7vw,88px); display:flex; flex-direction:column; gap:clamp(24px,3.5vw,40px); }
+h1, h2, h3 { font-family:'Lilita One', 'Baloo 2', sans-serif; font-weight:400; margin:0; letter-spacing:0.2px; text-wrap:balance; }
+h1 { font-size:clamp(46px,7vw,84px); line-height:0.98; }
+h2 { font-size:clamp(34px,4.4vw,52px); line-height:1.04; }
+h3 { font-size:28px; line-height:1.1; }
+p { margin:0; text-wrap:pretty; }
+.lead { font-size:20px; line-height:1.55; font-weight:700; max-width:760px; }
+.body { font-size:18px; line-height:1.6; max-width:760px; }
+.eyebrow { font-family:'Lilita One', sans-serif; font-size:22px; color:var(--muted); }
+.card { background:#FFFFFF; border:3px solid var(--ink); border-radius:24px; box-shadow:0 5px 0 var(--ink); padding:clamp(18px,2.6vw,28px); }
+.grid { display:grid; gap:24px; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.pic { display:block; width:100%; aspect-ratio:1024/683; object-fit:cover; border:3px solid var(--ink); border-radius:18px; }
+.time { font-family:'Lilita One', sans-serif; font-size:24px; }
+.say { display:flex; align-items:center; gap:12px; }
+.say p { font-size:18px; line-height:1.45; font-weight:700; }
+.mark { background:var(--sun); border:2px solid var(--ink); border-radius:10px; padding:0 6px; white-space:nowrap; }
+.speak { flex:none; width:48px; height:48px; border-radius:50%; border:3px solid var(--ink); background:var(--mint); box-shadow:0 3px 0 var(--ink); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0; }
+.speak svg { width:24px; height:24px; }
+.speak:active { transform:translateY(2px); box-shadow:0 1px 0 var(--ink); }
+.soon { display:inline-flex; flex-direction:column; padding:10px 22px; background:#FFFFFF; border:3px solid var(--ink); border-radius:18px; box-shadow:0 5px 0 var(--ink); }
+.soon small { font-size:13px; font-weight:800; color:#5E6386; }
+.soon strong { font-family:'Lilita One', sans-serif; font-weight:400; font-size:22px; }
+ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap:8px; font-size:17px; line-height:1.55; }
+.gap { display:inline-block; min-width:4.5em; border-bottom:3px solid var(--ink); }
+.faces { max-width:860px; display:grid; gap:18px; grid-template-columns:repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
+.face { background:#FFFFFF; border:3px solid var(--ink); border-radius:22px; box-shadow:0 5px 0 var(--ink); padding:10px 10px 12px; display:flex; flex-direction:column; align-items:center; gap:8px; }
+.face img { width:100%; aspect-ratio:1; border-radius:14px; border:2px solid var(--ink); display:block; }
+.face span { font-family:'Lilita One', sans-serif; font-size:24px; }
+.langs { display:flex; flex-wrap:wrap; gap:10px; }
+.langs span { font-weight:800; font-size:17px; padding:4px 14px; background:var(--cream); border:2px solid var(--ink); border-radius:14px; }
+.btn { display:inline-flex; align-items:center; min-height:52px; padding:0 22px; background:var(--sun); border:3px solid var(--ink); border-radius:18px; box-shadow:0 5px 0 var(--ink); text-decoration:none; font-family:'Lilita One', sans-serif; font-size:20px; color:var(--ink); }
+</style>
+</head>
+<body>
+
+<header class="wrap" style="padding-top:20px; padding-bottom:20px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+  <a href="index.html" style="display:flex; align-items:center; gap:12px; text-decoration:none;">
+    <img src="apple-touch-icon.png" alt="" style="width:48px; height:48px; border-radius:14px; border:3px solid #1B1B3A; display:block;">
+    <span style="font-family:'Baloo 2', sans-serif; font-weight:800; font-size:28px; line-height:1;">Verb Hop</span>
+  </a>
+  <nav style="display:flex; align-items:center; gap:clamp(14px,2.4vw,28px); flex-wrap:wrap; font-weight:700; font-size:16px;">
+    <a href="index.html" style="text-decoration:none;">Verb Hop</a>
+    <a href="monsters.html" style="text-decoration:underline;">Verb Monsters</a>
+    <a href="support.html" style="text-decoration:none;">Support</a>
+  </nav>
+</header>
+
+<main>
+<div class="monsters">
+
+<section class="wrap sec">
+  <div style="display:flex; flex-direction:column; gap:16px;">
+    <span class="eyebrow">A verb game for ages 9 to 11</span>
+    <h1>Verb Monsters<br>Ate, not eated.</h1>
+    <p class="lead">Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. Ten funny monsters act out 50 everyday verbs, each in a picture for yesterday, now and tomorrow. A fourth time, every day, is for habits.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Yesterday</span>
+      <img class="pic" src="assets/monsters/eat-yesterday.webp" alt="The table is empty except for the fork and a few crumbs, and the plate is gone. Pumpkin pats his round tummy and grins.">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/eat-yesterday.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Yesterday, Pumpkin <span class="mark">ate</span> his dinner and the plate.</p></div>
+    </div>
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Now</span>
+      <img class="pic" src="assets/monsters/eat-now.webp" alt="Pumpkin's mouth is full of spaghetti, and a bite is missing from the edge of the plate.">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/eat-now.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Now, Pumpkin <span class="mark">is eating</span> his dinner and the plate.</p></div>
+    </div>
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Tomorrow</span>
+      <img class="pic" src="assets/monsters/eat-tomorrow.webp" alt="A plate of spaghetti and meatballs sits on the table in front of Pumpkin. He holds a fork and licks his lips.">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/eat-tomorrow.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Tomorrow, Pumpkin <span class="mark">will eat</span> his dinner and the plate.</p></div>
+    </div>
+  </div>
+
+  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:16px 24px;">
+    <div class="soon"><small>Coming soon to</small><strong>Google Play and the App Store</strong></div>
+    <p style="font-size:18px; font-weight:800;">Free to try with 10 verbs. No account, no ads, no subscription.</p>
+  </div>
+</section>
+
+</div>
+
+<section class="wrap sec" id="levels">
+  <h2>Two levels</h2>
+  <div class="grid">
+    <div class="card" style="display:flex; flex-direction:column; gap:12px;">
+      <h3>Pick</h3>
+      <p class="body">Look at the picture and choose the sentence that fits: “jumped”, “is jumping” or “will jump”.</p>
+    </div>
+    <div class="card" style="display:flex; flex-direction:column; gap:12px;">
+      <h3>Write it</h3>
+      <p class="body">The sentence has a gap and the verb after it. Type the form yourself, both words for “is eating” or “will eat”.</p>
+      <p style="font-size:18px; line-height:1.5; font-weight:700; padding:12px 14px; background:var(--cream); border:2px solid var(--ink); border-radius:14px;">Yesterday, Pumpkin <span class="gap">&nbsp;</span> his dinner and the plate. (eat)</p>
+    </div>
+  </div>
+  <div class="card" style="display:flex; flex-direction:column; gap:12px; background:var(--cream);">
+    <h3>Help that teaches</h3>
+    <ul class="ticks">
+      <li>Typed the form of another time? A hint points back to the time of the picture.</li>
+      <li>Typed a known mistake like “eated” or “runned”? Verb Monsters says we don’t say that.</li>
+      <li>Missed the spelling? First the first letter and a line for each letter, then the whole form to copy.</li>
+      <li>Gentle hints, never “wrong!”.</li>
+    </ul>
+  </div>
+  <p class="body">Switch between the levels on the home screen at any time.</p>
+</section>
+
+<section class="wrap sec" id="sayit" style="padding-top:0;">
+  <h2>Say it</h2>
+  <p class="body">After each round, your child says the sentence aloud. Verb Monsters listens with speech recognition that runs on the device itself, and when it hears the sentence right there are fireworks and a cheer. When it doesn’t, it stays quiet: a machine that can mishear should never tell a child they were wrong. Every sentence is spoken first, so children hear the form before they say it.</p>
+</section>
+
+<div class="monsters">
+<section class="wrap sec" id="monsters">
+  <div style="display:flex; flex-direction:column; gap:12px;">
+    <h2>Meet the ten monsters</h2>
+    <p class="body" style="font-weight:700;">Each monster acts out five verbs, and they are funny, never frightening.</p>
+  </div>
+  <div class="faces">
+    <div class="face"><img src="assets/monsters/pumpkin.webp" alt="Pumpkin, a round orange monster with horns"><span>Pumpkin</span></div>
+    <div class="face"><img src="assets/monsters/olive.webp" alt="Olive, a tall teal monster"><span>Olive</span></div>
+    <div class="face"><img src="assets/monsters/jelly.webp" alt="Jelly, a lime-green blob monster"><span>Jelly</span></div>
+    <div class="face"><img src="assets/monsters/plum.webp" alt="Plum, a purple monster with a headband"><span>Plum</span></div>
+    <div class="face"><img src="assets/monsters/noodle.webp" alt="Noodle, a red furry monster"><span>Noodle</span></div>
+    <div class="face"><img src="assets/monsters/tulip.webp" alt="Tulip, a sky-blue monster with three eyes"><span>Tulip</span></div>
+    <div class="face"><img src="assets/monsters/marble.webp" alt="Marble, a blue monster with one eye"><span>Marble</span></div>
+    <div class="face"><img src="assets/monsters/bramble.webp" alt="Bramble, a magenta monster with curly horns"><span>Bramble</span></div>
+    <div class="face"><img src="assets/monsters/custard.webp" alt="Custard, a shaggy yellow monster"><span>Custard</span></div>
+    <div class="face"><img src="assets/monsters/zap.webp" alt="Zap, an amber monster with bat wings"><span>Zap</span></div>
+  </div>
+</section>
+</div>
+
+<section class="wrap sec" id="languages">
+  <h2>Help in your family’s language</h2>
+  <p class="body">Verb Monsters teaches American English, with every sentence recorded in an American voice. The instructions and hints can be in English (American or British) or in your own language, so a child still learning English always knows what to do.</p>
+  <div class="langs"><span>English</span><span>Français</span><span>Deutsch</span><span>Español</span><span>Nederlands</span><span>Svenska</span><span>日本語</span><span>한국어</span><span>中文</span></div>
+</section>
+
+<section class="wrap sec" id="parents" style="padding-top:0;">
+  <h2>For parents</h2>
+  <div class="grid">
+    <div class="card"><ul class="ticks">
+      <li>A Parents area, behind a grown-up question, with each child’s progress in Pick and in Write it, minutes played and the verbs they know.</li>
+      <li>A Send feedback button that reaches us directly.</li>
+    </ul></div>
+    <div class="card"><ul class="ticks">
+      <li>No ads. No accounts. No tracking. Nothing about your child leaves the device.</li>
+      <li>Voice recordings are checked on the device and never saved or sent.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="price" style="padding-top:0;">
+  <h2>Price</h2>
+  <div class="card" style="display:flex; flex-direction:column; gap:12px; background:var(--cream);">
+    <p class="body" style="font-weight:700;">Try 10 verbs free: jump, paint, eat, run, throw, climb, plant, kick, swim and go. Then unlock all 50 with one purchase, for all the children on the device. No subscription. The price is shown in the store and differs between countries.</p>
+  </div>
+  <p class="body">Questions? Write to <a href="mailto:verbhop@gmail.com" style="font-weight:800;">verbhop@gmail.com</a>. Verb Monsters has its own <a href="monsters-privacy.html" style="font-weight:800;">privacy policy</a> and <a href="monsters-terms.html" style="font-weight:800;">terms of use</a>.</p>
+  <p><a class="btn" href="index.html">Younger children? Meet Verb Hop, for ages 6 to 8</a></p>
+</section>
+</main>
+
+<footer class="wrap" style="padding-top:28px; padding-bottom:40px; border-top:3px solid #1B1B3A; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px 32px;">
+  <div style="display:flex; align-items:center; gap:12px;">
+    <img src="apple-touch-icon.png" alt="" style="width:36px; height:36px; border-radius:10px; border:2px solid #1B1B3A; display:block;">
+    <span style="font-family:'Baloo 2', sans-serif; font-weight:800; font-size:20px;">Verb Hop</span>
+    <span style="font-size:14px; font-weight:600; color:#5E6386;">© 2026</span>
+  </div>
+  <nav style="display:flex; flex-wrap:wrap; gap:24px; font-size:15px; font-weight:700;">
+    <a href="monsters-privacy.html">Verb Monsters privacy</a>
+    <a href="monsters-terms.html">Verb Monsters terms</a>
+    <a href="support.html">Support</a>
+  </nav>
+  <span style="flex-basis:100%; font-size:14px; font-weight:600; color:#5E6386;">Verb Hop and Verb Monsters are published by PropertySight LLC. Illustrations created with ChatGPT.</span>
+</footer>
+
+<script>
+(function () {
+  var current = null;
+  document.querySelectorAll('.speak').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (current) { current.pause(); current.currentTime = 0; }
+      current = new Audio(b.getAttribute('data-clip'));
+      var p = current.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+  });
+})();
+</script>
+</body>
+</html>
