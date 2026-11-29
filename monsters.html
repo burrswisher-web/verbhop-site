@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verb Monsters · a verb game for ages 9 to 11</title>
-<meta name="description" content="Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. Ten funny monsters act out 50 everyday verbs. Pick the sentence, write the verb, say it aloud.">
+<meta name="description" content="Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. Ten funny monsters act out 50 everyday verbs, with 40 more in a pack. Pick the sentence, write the verb in the advanced Write it level, say it aloud.">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,6 +49,12 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
 .face span { font-family:'Lilita One', sans-serif; font-size:24px; }
 .langs { display:flex; flex-wrap:wrap; gap:10px; }
 .langs span { font-weight:800; font-size:17px; padding:4px 14px; background:var(--cream); border:2px solid var(--ink); border-radius:14px; }
+.badge { align-self:flex-start; font-weight:800; font-size:15px; line-height:1.2; padding:5px 14px; border:2px solid var(--ink); border-radius:999px; }
+.chips { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:10px; }
+.chips li { font-size:16px; font-weight:600; padding:4px 12px; background:#FFFFFF; border:2px solid var(--ink); border-radius:14px; white-space:nowrap; }
+.chips li.irr { font-weight:800; background:var(--cream); }
+@media (max-width:480px) { .chips { gap:8px; } .chips li { font-size:15px; padding:3px 9px; } }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .btn { display:inline-flex; align-items:center; min-height:52px; padding:0 22px; background:var(--sun); border:3px solid var(--ink); border-radius:18px; box-shadow:0 5px 0 var(--ink); text-decoration:none; font-family:'Lilita One', sans-serif; font-size:20px; color:var(--ink); }
 </style>
 </head>
@@ -73,7 +79,7 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
   <div style="display:flex; flex-direction:column; gap:16px;">
     <span class="eyebrow">A verb game for ages 9 to 11</span>
     <h1>Verb Monsters<br>Ate, not eated.</h1>
-    <p class="lead">Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. Ten funny monsters act out 50 everyday verbs, each in a picture for yesterday, now and tomorrow. A fourth time, every day, is for habits.</p>
+    <p class="lead">Verb Monsters helps children aged 9 to 11 use the right verb form for the right time. There are two levels: Pick, and <a href="#levels">Write it</a>, the advanced level where children type the verb form themselves. Ten funny monsters act out 50 everyday verbs (<a href="#pack">40 more</a> come in a pack), each in a picture for yesterday, now and tomorrow. A fourth time, every day, is for habits.</p>
   </div>
 
   <div class="grid">
@@ -103,13 +109,15 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
 </div>
 
 <section class="wrap sec" id="levels">
-  <h2>Two levels</h2>
+  <h2>Two levels: Pick, then Write it</h2>
   <div class="grid">
     <div class="card" style="display:flex; flex-direction:column; gap:12px;">
+      <span class="badge" style="background:var(--mint);">Level 1</span>
       <h3>Pick</h3>
       <p class="body">Look at the picture and choose the sentence that fits: “jumped”, “is jumping” or “will jump”.</p>
     </div>
     <div class="card" style="display:flex; flex-direction:column; gap:12px;">
+      <span class="badge" style="background:var(--sun);">Level 2 · Advanced</span>
       <h3>Write it</h3>
       <p class="body">The sentence has a gap and the verb after it. Type the form yourself, both words for “is eating” or “will eat”.</p>
       <p style="font-size:18px; line-height:1.5; font-weight:700; padding:12px 14px; background:var(--cream); border:2px solid var(--ink); border-radius:14px;">Yesterday, Pumpkin <span class="gap">&nbsp;</span> his dinner and the plate. (eat)</p>
@@ -136,7 +144,7 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
 <section class="wrap sec" id="monsters">
   <div style="display:flex; flex-direction:column; gap:12px;">
     <h2>Meet the ten monsters</h2>
-    <p class="body" style="font-weight:700;">Each monster acts out five verbs, and they are funny, never frightening.</p>
+    <p class="body" style="font-weight:700;">Each monster acts out five of the first 50 verbs and four more in the pack, and they are funny, never frightening.</p>
   </div>
   <div class="faces">
     <div class="face"><img src="assets/monsters/pumpkin.webp" alt="Pumpkin, a round orange monster with horns"><span>Pumpkin</span></div>
@@ -153,7 +161,79 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
 </section>
 </div>
 
-<section class="wrap sec" id="languages">
+<section class="wrap sec" id="pack">
+  <div style="display:flex; flex-direction:column; gap:12px;">
+    <h2>40 more verbs</h2>
+    <p class="body" style="font-weight:700;">A pack bought separately, after the unlock, adds 40 more verbs: the same ten monsters, three pictures for each verb, and 23 of the 40 are irregular.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Yesterday</span>
+      <img class="pic" src="assets/monsters/hide-yesterday.webp" alt="Pumpkin bursts up out of the crate with oranges flying everywhere. Jelly, who was looking for him, jumps back in surprise." loading="lazy">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/hide-yesterday.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Yesterday, Pumpkin <span class="mark">hid</span> in a box of oranges.</p></div>
+    </div>
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Now</span>
+      <img class="pic" src="assets/monsters/hide-now.webp" alt="Pumpkin ducks down into the crate and pulls the oranges over his head." loading="lazy">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/hide-now.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Now, Pumpkin <span class="mark">is hiding</span> in a box of oranges.</p></div>
+    </div>
+    <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+      <span class="time">Tomorrow</span>
+      <img class="pic" src="assets/monsters/hide-tomorrow.webp" alt="A big wooden crate full of oranges stands in the fruit shop. Pumpkin peeks over its edge." loading="lazy">
+      <div class="say"><button class="speak" type="button" data-clip="assets/monsters/hide-tomorrow.mp3" aria-label="Hear the sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1B1B3A" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button><p>Tomorrow, Pumpkin <span class="mark">will hide</span> in a box of oranges.</p></div>
+    </div>
+  </div>
+
+  <div class="card" style="display:flex; flex-direction:column; gap:14px;">
+    <h3>The 40 verbs in the pack</h3>
+    <p style="font-size:16px; font-weight:600; color:#5E6386;">Each verb with its past form. The 23 irregular ones are in bold, on yellow.</p>
+    <ul class="chips">
+    <li class="irr">cut <span aria-hidden="true">→</span><span class="vh">, past:</span> cut <span class="vh">(irregular)</span></li>
+    <li>help <span aria-hidden="true">→</span><span class="vh">, past:</span> helped</li>
+    <li class="irr">send <span aria-hidden="true">→</span><span class="vh">, past:</span> sent <span class="vh">(irregular)</span></li>
+    <li class="irr">hold <span aria-hidden="true">→</span><span class="vh">, past:</span> held <span class="vh">(irregular)</span></li>
+    <li class="irr">get <span aria-hidden="true">→</span><span class="vh">, past:</span> got <span class="vh">(irregular)</span></li>
+    <li class="irr">hit <span aria-hidden="true">→</span><span class="vh">, past:</span> hit <span class="vh">(irregular)</span></li>
+    <li>dance <span aria-hidden="true">→</span><span class="vh">, past:</span> danced</li>
+    <li>laugh <span aria-hidden="true">→</span><span class="vh">, past:</span> laughed</li>
+    <li>drop <span aria-hidden="true">→</span><span class="vh">, past:</span> dropped</li>
+    <li>try <span aria-hidden="true">→</span><span class="vh">, past:</span> tried</li>
+    <li class="irr">lose <span aria-hidden="true">→</span><span class="vh">, past:</span> lost <span class="vh">(irregular)</span></li>
+    <li class="irr">read <span aria-hidden="true">→</span><span class="vh">, past:</span> read <span class="vh">(irregular)</span></li>
+    <li>cry <span aria-hidden="true">→</span><span class="vh">, past:</span> cried</li>
+    <li>listen <span aria-hidden="true">→</span><span class="vh">, past:</span> listened</li>
+    <li>wait <span aria-hidden="true">→</span><span class="vh">, past:</span> waited</li>
+    <li class="irr">tell <span aria-hidden="true">→</span><span class="vh">, past:</span> told <span class="vh">(irregular)</span></li>
+    <li class="irr">stand <span aria-hidden="true">→</span><span class="vh">, past:</span> stood <span class="vh">(irregular)</span></li>
+    <li class="irr">forget <span aria-hidden="true">→</span><span class="vh">, past:</span> forgot <span class="vh">(irregular)</span></li>
+    <li>ask <span aria-hidden="true">→</span><span class="vh">, past:</span> asked</li>
+    <li class="irr">feel <span aria-hidden="true">→</span><span class="vh">, past:</span> felt <span class="vh">(irregular)</span></li>
+    <li class="irr">put <span aria-hidden="true">→</span><span class="vh">, past:</span> put <span class="vh">(irregular)</span></li>
+    <li>fix <span aria-hidden="true">→</span><span class="vh">, past:</span> fixed</li>
+    <li class="irr">bring <span aria-hidden="true">→</span><span class="vh">, past:</span> brought <span class="vh">(irregular)</span></li>
+    <li class="irr">find <span aria-hidden="true">→</span><span class="vh">, past:</span> found <span class="vh">(irregular)</span></li>
+    <li>show <span aria-hidden="true">→</span><span class="vh">, past:</span> showed</li>
+    <li>play <span aria-hidden="true">→</span><span class="vh">, past:</span> played</li>
+    <li>clap <span aria-hidden="true">→</span><span class="vh">, past:</span> clapped</li>
+    <li>wave <span aria-hidden="true">→</span><span class="vh">, past:</span> waved</li>
+    <li class="irr">hide <span aria-hidden="true">→</span><span class="vh">, past:</span> hid <span class="vh">(irregular)</span></li>
+    <li class="irr">choose <span aria-hidden="true">→</span><span class="vh">, past:</span> chose <span class="vh">(irregular)</span></li>
+    <li class="irr">begin <span aria-hidden="true">→</span><span class="vh">, past:</span> began <span class="vh">(irregular)</span></li>
+    <li>talk <span aria-hidden="true">→</span><span class="vh">, past:</span> talked</li>
+    <li>watch <span aria-hidden="true">→</span><span class="vh">, past:</span> watched</li>
+    <li class="irr">give <span aria-hidden="true">→</span><span class="vh">, past:</span> gave <span class="vh">(irregular)</span></li>
+    <li class="irr">wear <span aria-hidden="true">→</span><span class="vh">, past:</span> wore <span class="vh">(irregular)</span></li>
+    <li class="irr">leave <span aria-hidden="true">→</span><span class="vh">, past:</span> left <span class="vh">(irregular)</span></li>
+    <li class="irr">meet <span aria-hidden="true">→</span><span class="vh">, past:</span> met <span class="vh">(irregular)</span></li>
+    <li class="irr">say <span aria-hidden="true">→</span><span class="vh">, past:</span> said <span class="vh">(irregular)</span></li>
+    <li>learn <span aria-hidden="true">→</span><span class="vh">, past:</span> learned</li>
+    <li class="irr">break <span aria-hidden="true">→</span><span class="vh">, past:</span> broke <span class="vh">(irregular)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap sec" id="languages" style="padding-top:0;">
   <h2>Help in your family’s language</h2>
   <p class="body">Verb Monsters teaches American English, with every sentence recorded in an American voice. The instructions and hints can be in English (American or British) or in your own language, so a child still learning English always knows what to do.</p>
   <div class="langs"><span>English</span><span>Français</span><span>Deutsch</span><span>Español</span><span>Nederlands</span><span>Svenska</span><span>日本語</span><span>한국어</span><span>中文</span></div>
@@ -176,7 +256,7 @@ ul.ticks { margin:0; padding-left:22px; display:flex; flex-direction:column; gap
 <section class="wrap sec" id="price" style="padding-top:0;">
   <h2>Price</h2>
   <div class="card" style="display:flex; flex-direction:column; gap:12px; background:var(--cream);">
-    <p class="body" style="font-weight:700;">Try 10 verbs free: jump, paint, eat, run, throw, climb, plant, kick, swim and go. Then unlock all 50 with one purchase, for all the children on the device. No subscription. The price is shown in the store and differs between countries.</p>
+    <p class="body" style="font-weight:700;">Try 10 verbs free: jump, paint, eat, run, throw, climb, plant, kick, swim and go. Then unlock all 50 with one purchase, for all the children on the device. The 40 more verbs come as a separate pack, also one purchase for all the children on the device. No subscription. Prices are shown in the store and differ between countries.</p>
   </div>
   <p class="body">Questions? Write to <a href="mailto:verbhop@gmail.com" style="font-weight:800;">verbhop@gmail.com</a>. Verb Monsters has its own <a href="monsters-privacy.html" style="font-weight:800;">privacy policy</a> and <a href="monsters-terms.html" style="font-weight:800;">terms of use</a>.</p>
   <p><a class="btn" href="index.html">Younger children? Meet Verb Hop, for ages 6 to 8</a></p>
