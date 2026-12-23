@@ -1,0 +1,53 @@
+# Verb Hop
+
+> Verb Hop is a picture game that helps children aged 6 to 8, and children learning English, get English verb forms right: "jumped", "is jumping", "will jump". It is on Google Play and the App Store, free to try, with no ads, no accounts, no tracking and no subscription. Published by PropertySight LLC.
+
+This file is a plain-text summary of verbhop.com. There are three apps: Verb Hop (ages 6 to 8), Verb Monsters (ages 9 to 11) and Verb Hop Spanish (ages 6 to 8, coming soon).
+
+## Verb Hop
+
+- For: ages 6 to 8, including children who say "runned" and "goed", and children learning English. Every word is spoken, so children who can't read yet can play on their own.
+- How it works: two rabbits, Bop and Béa, act out everyday verbs in pictures for yesterday, now and tomorrow. The child taps the sentence that fits the picture, then can say it aloud. A game is ten rounds, five to ten minutes.
+- Say it: speech recognition on the device checks the spoken sentence. When it doesn't recognise the sentence it stays quiet; it never says "wrong". It is optional.
+- Verbs: 130 in all, regular and irregular. 10 are free, the unlock brings it to 50, and two packs add 40 each.
+- Price (US dollars, each paid once; prices may differ by country): 10 verbs free; unlock 40 more verbs, $5.99; after the unlock, the pack "Talk, share and play", $2.99, and the pack "Weather, water and senses", $2.99. No subscription.
+- Devices: Android tablets and phones, iPad and iPhone. Works offline once installed.
+- Voices: American or British English. Instructions can be spoken in English, French, German, Spanish, Dutch, Swedish, Japanese, Korean or Chinese.
+- Parents area: progress for each child, behind a short multiplication question. One purchase covers every child on the device.
+- Google Play: https://play.google.com/store/apps/details?id=com.verbhop.app
+- App Store: https://apps.apple.com/app/verb-hop/id6825750456
+
+## Verb Monsters
+
+- For: ages 9 to 11.
+- How it works: ten monsters act out 50 everyday verbs, with 40 more in a pack. There are two levels: Pick (choose the sentence) and Write it (type the verb form). Children then say the sentence aloud.
+- Price: 10 verbs free; one purchase unlocks all 50; the 40 more verbs are a separate one-time purchase. Prices are shown in the store. No subscription.
+- Google Play: https://play.google.com/store/apps/details?id=com.verbhop.monsters
+- App Store: coming soon.
+
+## Verb Hop Spanish
+
+- For: ages 6 to 8. Teaches Spanish verb forms ("saltó", "está saltando", "va a saltar") with 50 everyday verbs.
+- Coming soon to Google Play and the App Store.
+
+## Privacy
+
+- No personal information is collected. Names, results and settings stay on the device.
+- Voice recordings are checked on the device, held for a few seconds, and never saved or sent.
+- No ads, no analytics, no tracking, no accounts.
+
+## Pages
+
+- [Verb Hop](https://verbhop.com/): how it works, all 130 verbs, prices, questions parents ask
+- [Verb Monsters](https://verbhop.com/monsters.html): the game for ages 9 to 11
+- [Verb Hop Spanish](https://verbhop.com/spanish.html): in English and Spanish
+- [For schools](https://verbhop.com/schools.html): shared tablets, privacy, free classroom codes by email
+- [Support](https://verbhop.com/support.html): answers to common questions
+- [Verb Hop privacy policy](https://verbhop.com/privacy.html)
+- [Verb Hop terms of use](https://verbhop.com/terms.html)
+- [Verb Monsters privacy policy](https://verbhop.com/monsters-privacy.html)
+- [Verb Monsters terms of use](https://verbhop.com/monsters-terms.html)
+
+## Contact
+
+verbhop@gmail.com
